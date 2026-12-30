@@ -1,8 +1,7 @@
-- 👋 Hi, I’m @kkoMaster
+- 👋 Hi, I’m @kkoMaster. You can call me Donko
 - 👀 I’m interested is play game and code
 - 🌱 I’m currently learning c++
-- 💞️ I’m looking to collaborate on age 14 and like play game and code
-- 📫 How to reach me :in discord Bosscheung#0001
+- 📫 How to reach me :in discord Its_kko
 
 <!---
 kkoMaster/kkoMaster is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
