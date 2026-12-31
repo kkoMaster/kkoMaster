@@ -1,9 +1,13 @@
-- 👋 Hi, I’m @kkoMaster. You can call me Donko
-- 👀 I’m interested is play game and code
-- 🌱 I’m currently learning c++
-- 📫 How to reach me :in discord Its_kko
+### Hi, I'm EFFECT👋
 
-<!---
-kkoMaster/kkoMaster is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+FPS Gamer | VALORANT analyst | Currently Studying Engineering
+
+- 👀 I'm interested in playing games and coding
+- 🌱 I'm currently learning C++
+- 🛠️ I also use HTML, CSS, basic PHP, and Arduino Uno
+- 📫 Discord: Its_kko
+
+### What I've worked on
+
+- A library borrowing and return system for my secondary school, mainly HTML and CSS, with basic PHP
+- Silver award in the 3rd Guangdong-Hong Kong-Macao Greater Bay Area AI Skills Competition
